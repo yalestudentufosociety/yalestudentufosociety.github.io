@@ -1,2 +1,2 @@
 # yalestudentufosociety.github.io
-Yale Student UF 
+Yale Student UFO Society
